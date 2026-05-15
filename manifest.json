@@ -1,0 +1,8 @@
+{
+  "name": "assets-vfx-particles",
+  "description": "Game VFX and particle effects (explosions, trails, impacts, magic)",
+  "version": "0.1.0",
+  "category": "particles",
+  "theme": "vfx",
+  "assets": []
+}
