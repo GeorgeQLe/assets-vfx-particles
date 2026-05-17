@@ -4,5 +4,4091 @@
   "version": "0.1.0",
   "category": "particles",
   "theme": "vfx",
-  "assets": []
+  "totalAssets": 272,
+  "sources": [
+    "Kenney Particle Pack",
+    "Kenney Smoke Particles"
+  ],
+  "assets": [
+    {
+      "id": "kenney-particle-pack/Preview",
+      "name": "Preview",
+      "path": "assets/kenney/particle-pack/Preview.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_01",
+      "name": "Circle 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/circle_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_02",
+      "name": "Circle 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/circle_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_03",
+      "name": "Circle 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/circle_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_04",
+      "name": "Circle 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/circle_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_05",
+      "name": "Circle 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/circle_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/dirt_01",
+      "name": "Dirt 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/dirt_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/dirt_02",
+      "name": "Dirt 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/dirt_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/dirt_03",
+      "name": "Dirt 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/dirt_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/fire_01",
+      "name": "Fire 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/fire_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/fire_02",
+      "name": "Fire 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/fire_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_01",
+      "name": "Flame 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/flame_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_02",
+      "name": "Flame 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/flame_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_03",
+      "name": "Flame 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/flame_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_04",
+      "name": "Flame 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/flame_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_05",
+      "name": "Flame 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/flame_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_06",
+      "name": "Flame 06",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/flame_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flare_01",
+      "name": "Flare 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/flare_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/light_01",
+      "name": "Light 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/light_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/light_02",
+      "name": "Light 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/light_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/light_03",
+      "name": "Light 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/light_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_01",
+      "name": "Magic 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/magic_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_02",
+      "name": "Magic 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/magic_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_03",
+      "name": "Magic 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/magic_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_04",
+      "name": "Magic 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/magic_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_05",
+      "name": "Magic 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/magic_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_01",
+      "name": "Muzzle 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/muzzle_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_02",
+      "name": "Muzzle 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/muzzle_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_03",
+      "name": "Muzzle 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/muzzle_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_04",
+      "name": "Muzzle 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/muzzle_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_05",
+      "name": "Muzzle 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/muzzle_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scorch_01",
+      "name": "Scorch 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/scorch_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scorch_02",
+      "name": "Scorch 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/scorch_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scorch_03",
+      "name": "Scorch 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/scorch_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scratch_01",
+      "name": "Scratch 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/scratch_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_01",
+      "name": "Slash 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/slash_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_02",
+      "name": "Slash 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/slash_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_03",
+      "name": "Slash 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/slash_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_04",
+      "name": "Slash 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/slash_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_01",
+      "name": "Smoke 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_02",
+      "name": "Smoke 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_03",
+      "name": "Smoke 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_04",
+      "name": "Smoke 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_05",
+      "name": "Smoke 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_06",
+      "name": "Smoke 06",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_07",
+      "name": "Smoke 07",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_08",
+      "name": "Smoke 08",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_08.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_09",
+      "name": "Smoke 09",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_09.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_10",
+      "name": "Smoke 10",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/smoke_10.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_01",
+      "name": "Spark 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/spark_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_02",
+      "name": "Spark 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/spark_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_03",
+      "name": "Spark 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/spark_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_04",
+      "name": "Spark 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/spark_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_05",
+      "name": "Spark 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/spark_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_06",
+      "name": "Spark 06",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/spark_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_07",
+      "name": "Spark 07",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/spark_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_01",
+      "name": "Star 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_02",
+      "name": "Star 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_03",
+      "name": "Star 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_04",
+      "name": "Star 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_05",
+      "name": "Star 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_06",
+      "name": "Star 06",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_07",
+      "name": "Star 07",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_08",
+      "name": "Star 08",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_08.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_09",
+      "name": "Star 09",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/star_09.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/symbol_01",
+      "name": "Symbol 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/symbol_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/symbol_02",
+      "name": "Symbol 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/symbol_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_01",
+      "name": "Trace 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/trace_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_02",
+      "name": "Trace 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/trace_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_03",
+      "name": "Trace 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/trace_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_04",
+      "name": "Trace 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/trace_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_05",
+      "name": "Trace 05",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/trace_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_06",
+      "name": "Trace 06",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/trace_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_07",
+      "name": "Trace 07",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/trace_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/twirl_01",
+      "name": "Twirl 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/twirl_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/twirl_02",
+      "name": "Twirl 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/twirl_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/twirl_03",
+      "name": "Twirl 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/twirl_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_01",
+      "name": "Window 01",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/window_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_02",
+      "name": "Window 02",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/window_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_03",
+      "name": "Window 03",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/window_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_04",
+      "name": "Window 04",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/window_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_05_rotated",
+      "name": "Flame 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/flame_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_06_rotated",
+      "name": "Flame 06 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/flame_06_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_01_rotated",
+      "name": "Muzzle 01 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/muzzle_01_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_02_rotated",
+      "name": "Muzzle 02 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/muzzle_02_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_03_rotated",
+      "name": "Muzzle 03 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/muzzle_03_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_04_rotated",
+      "name": "Muzzle 04 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/muzzle_04_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_05_rotated",
+      "name": "Muzzle 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/muzzle_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_05_rotated",
+      "name": "Spark 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/spark_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_06_rotated",
+      "name": "Spark 06 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/spark_06_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_01_rotated",
+      "name": "Trace 01 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/trace_01_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_02_rotated",
+      "name": "Trace 02 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/trace_02_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_03_rotated",
+      "name": "Trace 03 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/trace_03_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_04_rotated",
+      "name": "Trace 04 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/trace_04_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_05_rotated",
+      "name": "Trace 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/trace_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_06_rotated",
+      "name": "Trace 06 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/trace_06_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_07_rotated",
+      "name": "Trace 07 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Transparent)/Rotated/trace_07_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_01",
+      "name": "Circle 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/circle_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_02",
+      "name": "Circle 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/circle_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_03",
+      "name": "Circle 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/circle_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_04",
+      "name": "Circle 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/circle_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/circle_05",
+      "name": "Circle 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/circle_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/dirt_01",
+      "name": "Dirt 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/dirt_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/dirt_02",
+      "name": "Dirt 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/dirt_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/dirt_03",
+      "name": "Dirt 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/dirt_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/fire_01",
+      "name": "Fire 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/fire_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/fire_02",
+      "name": "Fire 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/fire_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_01",
+      "name": "Flame 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/flame_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_02",
+      "name": "Flame 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/flame_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_03",
+      "name": "Flame 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/flame_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_04",
+      "name": "Flame 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/flame_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_05",
+      "name": "Flame 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/flame_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_06",
+      "name": "Flame 06",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/flame_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flare_01",
+      "name": "Flare 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/flare_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/light_01",
+      "name": "Light 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/light_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/light_02",
+      "name": "Light 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/light_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/light_03",
+      "name": "Light 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/light_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_01",
+      "name": "Magic 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/magic_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_02",
+      "name": "Magic 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/magic_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_03",
+      "name": "Magic 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/magic_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_04",
+      "name": "Magic 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/magic_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/magic_05",
+      "name": "Magic 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/magic_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_01",
+      "name": "Muzzle 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/muzzle_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_02",
+      "name": "Muzzle 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/muzzle_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_03",
+      "name": "Muzzle 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/muzzle_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_04",
+      "name": "Muzzle 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/muzzle_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_05",
+      "name": "Muzzle 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/muzzle_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scorch_01",
+      "name": "Scorch 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/scorch_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scorch_02",
+      "name": "Scorch 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/scorch_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scorch_03",
+      "name": "Scorch 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/scorch_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/scratch_01",
+      "name": "Scratch 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/scratch_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_01",
+      "name": "Slash 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/slash_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_02",
+      "name": "Slash 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/slash_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_03",
+      "name": "Slash 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/slash_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/slash_04",
+      "name": "Slash 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/slash_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_01",
+      "name": "Smoke 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_02",
+      "name": "Smoke 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_03",
+      "name": "Smoke 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_04",
+      "name": "Smoke 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_05",
+      "name": "Smoke 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_06",
+      "name": "Smoke 06",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_07",
+      "name": "Smoke 07",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_08",
+      "name": "Smoke 08",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_08.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_09",
+      "name": "Smoke 09",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_09.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/smoke_10",
+      "name": "Smoke 10",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/smoke_10.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_01",
+      "name": "Spark 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/spark_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_02",
+      "name": "Spark 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/spark_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_03",
+      "name": "Spark 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/spark_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_04",
+      "name": "Spark 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/spark_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_05",
+      "name": "Spark 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/spark_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_06",
+      "name": "Spark 06",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/spark_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_07",
+      "name": "Spark 07",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/spark_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_01",
+      "name": "Star 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_02",
+      "name": "Star 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_03",
+      "name": "Star 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_04",
+      "name": "Star 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_05",
+      "name": "Star 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_06",
+      "name": "Star 06",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_07",
+      "name": "Star 07",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_08",
+      "name": "Star 08",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_08.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/star_09",
+      "name": "Star 09",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/star_09.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/symbol_01",
+      "name": "Symbol 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/symbol_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/symbol_02",
+      "name": "Symbol 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/symbol_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_01",
+      "name": "Trace 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/trace_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_02",
+      "name": "Trace 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/trace_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_03",
+      "name": "Trace 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/trace_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_04",
+      "name": "Trace 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/trace_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_05",
+      "name": "Trace 05",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/trace_05.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_06",
+      "name": "Trace 06",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/trace_06.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_07",
+      "name": "Trace 07",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/trace_07.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/twirl_01",
+      "name": "Twirl 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/twirl_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/twirl_02",
+      "name": "Twirl 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/twirl_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/twirl_03",
+      "name": "Twirl 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/twirl_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_01",
+      "name": "Window 01",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/window_01.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_02",
+      "name": "Window 02",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/window_02.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_03",
+      "name": "Window 03",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/window_03.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/window_04",
+      "name": "Window 04",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/window_04.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_05_rotated",
+      "name": "Flame 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/flame_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/flame_06_rotated",
+      "name": "Flame 06 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/flame_06_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_01_rotated",
+      "name": "Muzzle 01 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/muzzle_01_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_02_rotated",
+      "name": "Muzzle 02 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/muzzle_02_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_03_rotated",
+      "name": "Muzzle 03 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/muzzle_03_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_04_rotated",
+      "name": "Muzzle 04 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/muzzle_04_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/muzzle_05_rotated",
+      "name": "Muzzle 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/muzzle_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_05_rotated",
+      "name": "Spark 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/spark_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/spark_06_rotated",
+      "name": "Spark 06 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/spark_06_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_01_rotated",
+      "name": "Trace 01 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/trace_01_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_02_rotated",
+      "name": "Trace 02 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/trace_02_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_03_rotated",
+      "name": "Trace 03 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/trace_03_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_04_rotated",
+      "name": "Trace 04 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/trace_04_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_05_rotated",
+      "name": "Trace 05 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/trace_05_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_06_rotated",
+      "name": "Trace 06 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/trace_06_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-particle-pack/trace_07_rotated",
+      "name": "Trace 07 Rotated",
+      "path": "assets/kenney/particle-pack/PNG (Black background)/Rotated/trace_07_rotated.png",
+      "source": "Kenney Particle Pack",
+      "sourceUrl": "https://kenney.nl/assets/particle-pack",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "particle-pack"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/preview",
+      "name": "Preview",
+      "path": "assets/kenney/smoke-particles/preview.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/sample",
+      "name": "Sample",
+      "path": "assets/kenney/smoke-particles/sample.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff00",
+      "name": "Whitepuff00",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff00.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff01",
+      "name": "Whitepuff01",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff01.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff02",
+      "name": "Whitepuff02",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff02.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff03",
+      "name": "Whitepuff03",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff03.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff04",
+      "name": "Whitepuff04",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff04.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff05",
+      "name": "Whitepuff05",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff05.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff06",
+      "name": "Whitepuff06",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff06.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff07",
+      "name": "Whitepuff07",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff07.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff08",
+      "name": "Whitepuff08",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff08.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff09",
+      "name": "Whitepuff09",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff09.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff10",
+      "name": "Whitepuff10",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff10.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff11",
+      "name": "Whitepuff11",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff11.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff12",
+      "name": "Whitepuff12",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff12.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff13",
+      "name": "Whitepuff13",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff13.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff14",
+      "name": "Whitepuff14",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff14.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff15",
+      "name": "Whitepuff15",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff15.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff16",
+      "name": "Whitepuff16",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff16.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff17",
+      "name": "Whitepuff17",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff17.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff18",
+      "name": "Whitepuff18",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff18.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff19",
+      "name": "Whitepuff19",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff19.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff20",
+      "name": "Whitepuff20",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff20.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff21",
+      "name": "Whitepuff21",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff21.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff22",
+      "name": "Whitepuff22",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff22.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff23",
+      "name": "Whitepuff23",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff23.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/whitePuff24",
+      "name": "Whitepuff24",
+      "path": "assets/kenney/smoke-particles/PNG/White puff/whitePuff24.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash00",
+      "name": "Flash00",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash00.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash01",
+      "name": "Flash01",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash01.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash02",
+      "name": "Flash02",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash02.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash03",
+      "name": "Flash03",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash03.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash04",
+      "name": "Flash04",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash04.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash05",
+      "name": "Flash05",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash05.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash06",
+      "name": "Flash06",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash06.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash07",
+      "name": "Flash07",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash07.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/flash08",
+      "name": "Flash08",
+      "path": "assets/kenney/smoke-particles/PNG/Flash/flash08.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart00",
+      "name": "Fart00",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart00.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart01",
+      "name": "Fart01",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart01.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart02",
+      "name": "Fart02",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart02.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart03",
+      "name": "Fart03",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart03.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart04",
+      "name": "Fart04",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart04.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart05",
+      "name": "Fart05",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart05.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart06",
+      "name": "Fart06",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart06.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart07",
+      "name": "Fart07",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart07.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/fart08",
+      "name": "Fart08",
+      "path": "assets/kenney/smoke-particles/PNG/Fart/fart08.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke00",
+      "name": "Blacksmoke00",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke00.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke01",
+      "name": "Blacksmoke01",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke01.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke02",
+      "name": "Blacksmoke02",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke02.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke03",
+      "name": "Blacksmoke03",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke03.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke04",
+      "name": "Blacksmoke04",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke04.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke05",
+      "name": "Blacksmoke05",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke05.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke06",
+      "name": "Blacksmoke06",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke06.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke07",
+      "name": "Blacksmoke07",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke07.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke08",
+      "name": "Blacksmoke08",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke08.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke09",
+      "name": "Blacksmoke09",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke09.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke10",
+      "name": "Blacksmoke10",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke10.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke11",
+      "name": "Blacksmoke11",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke11.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke12",
+      "name": "Blacksmoke12",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke12.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke13",
+      "name": "Blacksmoke13",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke13.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke14",
+      "name": "Blacksmoke14",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke14.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke15",
+      "name": "Blacksmoke15",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke15.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke16",
+      "name": "Blacksmoke16",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke16.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke17",
+      "name": "Blacksmoke17",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke17.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke18",
+      "name": "Blacksmoke18",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke18.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke19",
+      "name": "Blacksmoke19",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke19.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke20",
+      "name": "Blacksmoke20",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke20.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke21",
+      "name": "Blacksmoke21",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke21.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke22",
+      "name": "Blacksmoke22",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke22.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke23",
+      "name": "Blacksmoke23",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke23.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/blackSmoke24",
+      "name": "Blacksmoke24",
+      "path": "assets/kenney/smoke-particles/PNG/Black smoke/blackSmoke24.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion00",
+      "name": "Explosion00",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion00.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion01",
+      "name": "Explosion01",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion01.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion02",
+      "name": "Explosion02",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion02.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion03",
+      "name": "Explosion03",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion03.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion04",
+      "name": "Explosion04",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion04.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion05",
+      "name": "Explosion05",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion05.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion06",
+      "name": "Explosion06",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion06.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion07",
+      "name": "Explosion07",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion07.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-smoke-particles/explosion08",
+      "name": "Explosion08",
+      "path": "assets/kenney/smoke-particles/PNG/Explosion/explosion08.png",
+      "source": "Kenney Smoke Particles",
+      "sourceUrl": "https://kenney.nl/assets/smoke-particles",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "smoke-particles"
+      ],
+      "fileType": "png"
+    }
+  ]
 }
