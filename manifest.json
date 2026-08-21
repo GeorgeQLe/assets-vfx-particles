@@ -1,13 +1,14 @@
 {
   "name": "assets-vfx-particles",
   "description": "Game VFX and particle effects (explosions, trails, impacts, magic)",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "category": "particles",
   "theme": "vfx",
-  "totalAssets": 272,
+  "totalAssets": 527,
   "sources": [
     "Kenney Particle Pack",
-    "Kenney Smoke Particles"
+    "Kenney Smoke Particles",
+    "Kenney Pattern Pack Extra"
   ],
   "assets": [
     {
@@ -4089,6 +4090,3831 @@
         "smoke-particles"
       ],
       "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_000",
+      "name": "Pattern 000",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_000.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_001",
+      "name": "Pattern 001",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_001.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_002",
+      "name": "Pattern 002",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_002.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_003",
+      "name": "Pattern 003",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_003.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_004",
+      "name": "Pattern 004",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_004.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_005",
+      "name": "Pattern 005",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_005.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_006",
+      "name": "Pattern 006",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_006.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_007",
+      "name": "Pattern 007",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_007.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_008",
+      "name": "Pattern 008",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_008.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_009",
+      "name": "Pattern 009",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_009.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_010",
+      "name": "Pattern 010",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_010.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_011",
+      "name": "Pattern 011",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_011.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_012",
+      "name": "Pattern 012",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_012.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_013",
+      "name": "Pattern 013",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_013.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_014",
+      "name": "Pattern 014",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_014.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_015",
+      "name": "Pattern 015",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_015.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_016",
+      "name": "Pattern 016",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_016.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_017",
+      "name": "Pattern 017",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_017.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_018",
+      "name": "Pattern 018",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_018.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_019",
+      "name": "Pattern 019",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_019.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_020",
+      "name": "Pattern 020",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_020.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_021",
+      "name": "Pattern 021",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_021.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_022",
+      "name": "Pattern 022",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_022.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_023",
+      "name": "Pattern 023",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_023.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_024",
+      "name": "Pattern 024",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_024.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_025",
+      "name": "Pattern 025",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_025.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_026",
+      "name": "Pattern 026",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_026.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_027",
+      "name": "Pattern 027",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_027.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_028",
+      "name": "Pattern 028",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_028.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_029",
+      "name": "Pattern 029",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_029.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_030",
+      "name": "Pattern 030",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_030.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_031",
+      "name": "Pattern 031",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_031.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_032",
+      "name": "Pattern 032",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_032.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_033",
+      "name": "Pattern 033",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_033.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_034",
+      "name": "Pattern 034",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_034.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_035",
+      "name": "Pattern 035",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_035.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_036",
+      "name": "Pattern 036",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_036.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_037",
+      "name": "Pattern 037",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_037.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_038",
+      "name": "Pattern 038",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_038.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_039",
+      "name": "Pattern 039",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_039.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_040",
+      "name": "Pattern 040",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_040.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_041",
+      "name": "Pattern 041",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_041.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_042",
+      "name": "Pattern 042",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_042.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_043",
+      "name": "Pattern 043",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_043.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_044",
+      "name": "Pattern 044",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_044.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_045",
+      "name": "Pattern 045",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_045.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_046",
+      "name": "Pattern 046",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_046.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_047",
+      "name": "Pattern 047",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_047.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_048",
+      "name": "Pattern 048",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_048.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_049",
+      "name": "Pattern 049",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_049.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_050",
+      "name": "Pattern 050",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_050.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_051",
+      "name": "Pattern 051",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_051.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_052",
+      "name": "Pattern 052",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_052.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_053",
+      "name": "Pattern 053",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_053.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_054",
+      "name": "Pattern 054",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_054.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_055",
+      "name": "Pattern 055",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_055.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_056",
+      "name": "Pattern 056",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_056.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_057",
+      "name": "Pattern 057",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_057.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_058",
+      "name": "Pattern 058",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_058.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_059",
+      "name": "Pattern 059",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_059.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_060",
+      "name": "Pattern 060",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_060.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_061",
+      "name": "Pattern 061",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_061.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_062",
+      "name": "Pattern 062",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_062.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_063",
+      "name": "Pattern 063",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_063.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_064",
+      "name": "Pattern 064",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_064.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_065",
+      "name": "Pattern 065",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_065.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_066",
+      "name": "Pattern 066",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_066.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_067",
+      "name": "Pattern 067",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_067.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_068",
+      "name": "Pattern 068",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_068.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_069",
+      "name": "Pattern 069",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_069.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_070",
+      "name": "Pattern 070",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_070.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_071",
+      "name": "Pattern 071",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_071.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_072",
+      "name": "Pattern 072",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_072.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_073",
+      "name": "Pattern 073",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_073.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_074",
+      "name": "Pattern 074",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_074.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_075",
+      "name": "Pattern 075",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_075.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_076",
+      "name": "Pattern 076",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_076.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_077",
+      "name": "Pattern 077",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_077.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_078",
+      "name": "Pattern 078",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_078.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_079",
+      "name": "Pattern 079",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_079.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_080",
+      "name": "Pattern 080",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_080.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_081",
+      "name": "Pattern 081",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_081.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_082",
+      "name": "Pattern 082",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_082.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_083",
+      "name": "Pattern 083",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Default/pattern_083.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_000",
+      "name": "Pattern 000",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_000.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_001",
+      "name": "Pattern 001",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_001.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_002",
+      "name": "Pattern 002",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_002.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_003",
+      "name": "Pattern 003",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_003.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_004",
+      "name": "Pattern 004",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_004.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_005",
+      "name": "Pattern 005",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_005.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_006",
+      "name": "Pattern 006",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_006.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_007",
+      "name": "Pattern 007",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_007.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_008",
+      "name": "Pattern 008",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_008.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_009",
+      "name": "Pattern 009",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_009.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_010",
+      "name": "Pattern 010",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_010.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_011",
+      "name": "Pattern 011",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_011.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_012",
+      "name": "Pattern 012",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_012.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_013",
+      "name": "Pattern 013",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_013.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_014",
+      "name": "Pattern 014",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_014.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_015",
+      "name": "Pattern 015",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_015.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_016",
+      "name": "Pattern 016",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_016.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_017",
+      "name": "Pattern 017",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_017.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_018",
+      "name": "Pattern 018",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_018.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_019",
+      "name": "Pattern 019",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_019.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_020",
+      "name": "Pattern 020",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_020.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_021",
+      "name": "Pattern 021",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_021.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_022",
+      "name": "Pattern 022",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_022.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_023",
+      "name": "Pattern 023",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_023.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_024",
+      "name": "Pattern 024",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_024.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_025",
+      "name": "Pattern 025",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_025.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_026",
+      "name": "Pattern 026",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_026.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_027",
+      "name": "Pattern 027",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_027.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_028",
+      "name": "Pattern 028",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_028.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_029",
+      "name": "Pattern 029",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_029.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_030",
+      "name": "Pattern 030",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_030.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_031",
+      "name": "Pattern 031",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_031.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_032",
+      "name": "Pattern 032",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_032.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_033",
+      "name": "Pattern 033",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_033.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_034",
+      "name": "Pattern 034",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_034.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_035",
+      "name": "Pattern 035",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_035.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_036",
+      "name": "Pattern 036",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_036.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_037",
+      "name": "Pattern 037",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_037.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_038",
+      "name": "Pattern 038",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_038.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_039",
+      "name": "Pattern 039",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_039.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_040",
+      "name": "Pattern 040",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_040.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_041",
+      "name": "Pattern 041",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_041.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_042",
+      "name": "Pattern 042",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_042.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_043",
+      "name": "Pattern 043",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_043.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_044",
+      "name": "Pattern 044",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_044.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_045",
+      "name": "Pattern 045",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_045.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_046",
+      "name": "Pattern 046",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_046.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_047",
+      "name": "Pattern 047",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_047.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_048",
+      "name": "Pattern 048",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_048.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_049",
+      "name": "Pattern 049",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_049.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_050",
+      "name": "Pattern 050",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_050.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_051",
+      "name": "Pattern 051",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_051.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_052",
+      "name": "Pattern 052",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_052.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_053",
+      "name": "Pattern 053",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_053.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_054",
+      "name": "Pattern 054",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_054.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_055",
+      "name": "Pattern 055",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_055.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_056",
+      "name": "Pattern 056",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_056.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_057",
+      "name": "Pattern 057",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_057.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_058",
+      "name": "Pattern 058",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_058.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_059",
+      "name": "Pattern 059",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_059.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_060",
+      "name": "Pattern 060",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_060.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_061",
+      "name": "Pattern 061",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_061.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_062",
+      "name": "Pattern 062",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_062.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_063",
+      "name": "Pattern 063",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_063.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_064",
+      "name": "Pattern 064",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_064.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_065",
+      "name": "Pattern 065",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_065.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_066",
+      "name": "Pattern 066",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_066.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_067",
+      "name": "Pattern 067",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_067.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_068",
+      "name": "Pattern 068",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_068.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_069",
+      "name": "Pattern 069",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_069.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_070",
+      "name": "Pattern 070",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_070.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_071",
+      "name": "Pattern 071",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_071.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_072",
+      "name": "Pattern 072",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_072.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_073",
+      "name": "Pattern 073",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_073.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_074",
+      "name": "Pattern 074",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_074.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_075",
+      "name": "Pattern 075",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_075.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_076",
+      "name": "Pattern 076",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_076.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_077",
+      "name": "Pattern 077",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_077.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_078",
+      "name": "Pattern 078",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_078.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_079",
+      "name": "Pattern 079",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_079.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_080",
+      "name": "Pattern 080",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_080.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_081",
+      "name": "Pattern 081",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_081.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_082",
+      "name": "Pattern 082",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_082.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_083",
+      "name": "Pattern 083",
+      "path": "assets/kenney/pattern-pack-extra/PNG/Large (2×)/pattern_083.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/Preview",
+      "name": "Preview",
+      "path": "assets/kenney/pattern-pack-extra/Preview.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/tilesheet-large",
+      "name": "Tilesheet Large",
+      "path": "assets/kenney/pattern-pack-extra/Tilesheet/tilesheet-large.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/tilesheet",
+      "name": "Tilesheet",
+      "path": "assets/kenney/pattern-pack-extra/Tilesheet/tilesheet.png",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_000",
+      "name": "Pattern 000",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_000.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_001",
+      "name": "Pattern 001",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_001.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_002",
+      "name": "Pattern 002",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_002.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_003",
+      "name": "Pattern 003",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_003.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_004",
+      "name": "Pattern 004",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_004.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_005",
+      "name": "Pattern 005",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_005.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_006",
+      "name": "Pattern 006",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_006.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_007",
+      "name": "Pattern 007",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_007.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_008",
+      "name": "Pattern 008",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_008.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_009",
+      "name": "Pattern 009",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_009.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_010",
+      "name": "Pattern 010",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_010.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_011",
+      "name": "Pattern 011",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_011.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_012",
+      "name": "Pattern 012",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_012.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_013",
+      "name": "Pattern 013",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_013.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_014",
+      "name": "Pattern 014",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_014.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_015",
+      "name": "Pattern 015",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_015.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_016",
+      "name": "Pattern 016",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_016.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_017",
+      "name": "Pattern 017",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_017.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_018",
+      "name": "Pattern 018",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_018.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_019",
+      "name": "Pattern 019",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_019.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_020",
+      "name": "Pattern 020",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_020.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_021",
+      "name": "Pattern 021",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_021.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_022",
+      "name": "Pattern 022",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_022.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_023",
+      "name": "Pattern 023",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_023.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_024",
+      "name": "Pattern 024",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_024.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_025",
+      "name": "Pattern 025",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_025.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_026",
+      "name": "Pattern 026",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_026.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_027",
+      "name": "Pattern 027",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_027.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_028",
+      "name": "Pattern 028",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_028.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_029",
+      "name": "Pattern 029",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_029.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_030",
+      "name": "Pattern 030",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_030.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_031",
+      "name": "Pattern 031",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_031.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_032",
+      "name": "Pattern 032",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_032.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_033",
+      "name": "Pattern 033",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_033.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_034",
+      "name": "Pattern 034",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_034.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_035",
+      "name": "Pattern 035",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_035.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_036",
+      "name": "Pattern 036",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_036.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_037",
+      "name": "Pattern 037",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_037.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_038",
+      "name": "Pattern 038",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_038.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_039",
+      "name": "Pattern 039",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_039.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_040",
+      "name": "Pattern 040",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_040.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_041",
+      "name": "Pattern 041",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_041.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_042",
+      "name": "Pattern 042",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_042.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_043",
+      "name": "Pattern 043",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_043.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_044",
+      "name": "Pattern 044",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_044.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_045",
+      "name": "Pattern 045",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_045.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_046",
+      "name": "Pattern 046",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_046.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_047",
+      "name": "Pattern 047",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_047.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_048",
+      "name": "Pattern 048",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_048.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_049",
+      "name": "Pattern 049",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_049.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_050",
+      "name": "Pattern 050",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_050.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_051",
+      "name": "Pattern 051",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_051.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_052",
+      "name": "Pattern 052",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_052.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_053",
+      "name": "Pattern 053",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_053.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_054",
+      "name": "Pattern 054",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_054.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_055",
+      "name": "Pattern 055",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_055.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_056",
+      "name": "Pattern 056",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_056.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_057",
+      "name": "Pattern 057",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_057.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_058",
+      "name": "Pattern 058",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_058.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_059",
+      "name": "Pattern 059",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_059.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_060",
+      "name": "Pattern 060",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_060.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_061",
+      "name": "Pattern 061",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_061.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_062",
+      "name": "Pattern 062",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_062.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_063",
+      "name": "Pattern 063",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_063.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_064",
+      "name": "Pattern 064",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_064.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_065",
+      "name": "Pattern 065",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_065.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_066",
+      "name": "Pattern 066",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_066.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_067",
+      "name": "Pattern 067",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_067.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_068",
+      "name": "Pattern 068",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_068.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_069",
+      "name": "Pattern 069",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_069.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_070",
+      "name": "Pattern 070",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_070.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_071",
+      "name": "Pattern 071",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_071.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_072",
+      "name": "Pattern 072",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_072.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_073",
+      "name": "Pattern 073",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_073.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_074",
+      "name": "Pattern 074",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_074.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_075",
+      "name": "Pattern 075",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_075.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_076",
+      "name": "Pattern 076",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_076.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_077",
+      "name": "Pattern 077",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_077.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_078",
+      "name": "Pattern 078",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_078.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_079",
+      "name": "Pattern 079",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_079.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_080",
+      "name": "Pattern 080",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_080.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_081",
+      "name": "Pattern 081",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_081.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_082",
+      "name": "Pattern 082",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_082.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
+    },
+    {
+      "id": "kenney-pattern-pack-extra/pattern_083",
+      "name": "Pattern 083",
+      "path": "assets/kenney/pattern-pack-extra/Vector/pattern_083.svg",
+      "source": "Kenney Pattern Pack Extra",
+      "sourceUrl": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "tags": [
+        "particles",
+        "vfx",
+        "kenney",
+        "pattern-pack-extra"
+      ],
+      "fileType": "svg"
     }
   ]
 }
