@@ -4,7 +4,7 @@ Game VFX and particle effects (explosions, trails, impacts, magic)
 
 ## Stats
 
-- **Total assets**: 272
+- **Total assets**: 527
 - **License**: CC0-1.0 (all Kenney assets are public domain)
 - **Source**: [kenney.nl](https://kenney.nl)
 
@@ -13,6 +13,7 @@ Game VFX and particle effects (explosions, trails, impacts, magic)
 | Pack | Assets | License | Link |
 |------|--------|---------|------|
 | Kenney Particle Pack | 193 | CC0-1.0 | [Link](https://kenney.nl/assets/particle-pack) |
+| Kenney Pattern Pack Extra | 255 | CC0-1.0 | [Link](https://kenney.nl/assets/pattern-pack-extra) |
 | Kenney Smoke Particles | 79 | CC0-1.0 | [Link](https://kenney.nl/assets/smoke-particles) |
 
 ## Structure
@@ -22,7 +23,7 @@ assets-vfx-particles/
 ├── assets/kenney/    # Organized by source pack
 ├── previews/         # Pack preview images
 ├── LICENSES/         # License files per pack
-├── manifest.json     # Machine-readable asset index (272 entries)
+├── manifest.json     # Machine-readable asset index (527 entries)
 ├── tags.json         # Genre, theme, style tags
 └── README.md
 ```
